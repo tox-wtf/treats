@@ -21,12 +21,13 @@ pretty_assertions = "1"
 
 [features]
 inspect_none = []
+contains = []
 discard = []
 permit = []
 std = []
 path_to_string = [ "std" ]
 full = [ "path_to_string", "full_no_std" ]
-full_no_std = [ "inspect_none", "discard", "permit" ]
+full_no_std = [ "inspect_none", "discard", "permit", "contains" ]
 default = [ "full" ]
 
 [lints.clippy]

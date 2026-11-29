@@ -10,6 +10,9 @@
 #[cfg(feature = "inspect_none")] mod inspect_none;
 #[cfg(feature = "inspect_none")] pub use inspect_none::*;
 
+#[cfg(feature = "contains")] mod contains;
+#[cfg(feature = "contains")] pub use contains::*;
+
 #[cfg(feature = "discard")] mod discard;
 #[cfg(feature = "discard")] pub use discard::*;
 
