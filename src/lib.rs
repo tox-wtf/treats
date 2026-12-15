@@ -3,6 +3,7 @@
 #![cfg_attr(not(feature = "std"), no_std)]
 
 #[cfg(feature = "std")] extern crate std;
+#[cfg(feature = "alloc")] extern crate alloc;
 
 #[cfg(feature = "path_to_string")] mod path;
 #[cfg(feature = "path_to_string")] pub use path::*;

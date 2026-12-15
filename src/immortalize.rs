@@ -1,9 +1,9 @@
 //! The [`Immmortalize`] convenience trait for strings.
 
-#[cfg(not(feature = "std"))]
-extern crate alloc;
-#[cfg(not(feature = "std"))]
-use alloc::{borrow::Cow, boxed::Box, string::String};
+#[cfg(feature = "alloc")]
+use alloc::{boxed::Box, string::String};
+#[cfg(all(feature = "alloc", not(feature = "std")))]
+use alloc::borrow::Cow;
 #[cfg(feature = "std")]
 use std::borrow::Cow;
 
