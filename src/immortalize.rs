@@ -1,5 +1,12 @@
 //! The [`Immmortalize`] convenience trait for strings.
 
+#[cfg(not(feature = "std"))]
+extern crate alloc;
+#[cfg(not(feature = "std"))]
+use alloc::{borrow::Cow, boxed::Box, string::String};
+#[cfg(feature = "std")]
+use std::borrow::Cow;
+
 pub trait Immortalize {
     fn immortalize(self) -> &'static str;
 }
@@ -31,10 +38,7 @@ macro_rules! impl_immortalize_str {
     };
 }
 
-impl_immortalize_str!(String, Box<str>, &str);
-
-#[cfg(feature = "std")]
-impl_immortalize_str!(std::borrow::Cow<'_, str>);
+impl_immortalize_str!(String, &str, Box<str>, Cow<'_, str>);
 
 #[cfg(test)]
 mod tests {
