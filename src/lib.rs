@@ -19,6 +19,9 @@
 #[cfg(feature = "permit")] mod permit;
 #[cfg(feature = "permit")] pub use permit::*;
 
+#[cfg(feature = "immortalize")] mod immortalize;
+#[cfg(feature = "immortalize")] pub use immortalize::*;
+
 #[cfg(test)]
 #[allow(clippy::useless_attribute)]
 #[allow(unused_imports)]
