@@ -1,6 +1,6 @@
 [package]
 name = "treats"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2024"
 authors = [ "tox <tox@tox.wtf>" ]
 description = "A collection of utility traits for Rust's standard library"
