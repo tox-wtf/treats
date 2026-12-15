@@ -20,13 +20,14 @@ anyhow = "1"
 pretty_assertions = "1"
 
 [features]
-inspect_none = []
 contains = []
 discard = []
 immortalize = []
-permit = []
-std = []
+inspect_none = []
 path_to_string = [ "std" ]
+permit = []
+
+std = []
 full = [ "path_to_string", "full_no_std" ]
 full_no_std = [ "inspect_none", "discard", "permit", "contains", "immortalize" ]
 default = [ "full" ]
