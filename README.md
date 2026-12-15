@@ -1,16 +1,15 @@
-# Treats
-
-**A collection of utility traits for Rust's standard library**
+<div align="center">
+  <h1>Treats</h1>
+  <p>A collection of utility traits for Rust's standard library</p>
+</div>
 
 ## Traits
-- `PathToString` adds methods `to_string()` and `to_lossy_string()` for the
-  following structs:
-    - `Path`
-    - `PathBuf`
-    - `OsStr`
-    - `OsString`
-- `OptionInspectNone` adds an `inspect_none()` method to `Option` that works
-  similarly to the `inspect_err()` method on `Result`
-- `Discard` adds the `discard()` method for all types
-- `Permit` adds the `permit()`, `permit_if()`, and `permit_all()` methods to
-  `Result`s
+
+| Trait | Description |
+| ----- | ----------- |
+| `Contains` | Adds the `contains()` method to `Option` and `Result` |
+| `Discard` | Adds the `discard()` method for all types |
+| `Immortalize` | Adds the `immortalize()` method to several string types |
+| `InspectNone` | Adds the `inspect_none()` method to `Option` |
+| `PathToString` | Adds the `to_string()` and `to_lossy_string()` methods for path-adjacent types |
+| `Permit` | Adds the `permit()`, `permit_if()`, and `permit_all()` methods to `Result` |
